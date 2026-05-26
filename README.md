@@ -1,4 +1,5 @@
 # Sales & Demand Forecasting for Businesses
+## 🚀 [Click Here to View the Live Interactive App](https://sales-demand-forecasting-iw8g5cmno2zsjiw98stw3l.streamlit.app/)
 
 An end-to-end data science project utilizing **SQL** for structured data storage and **Python** for time-series forecasting.
 
